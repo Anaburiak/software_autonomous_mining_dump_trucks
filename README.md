@@ -1,0 +1,1 @@
+# software_autonomous_mining_dump_trucks
